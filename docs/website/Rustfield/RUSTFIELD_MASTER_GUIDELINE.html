@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rustfield Wear — Brand Identity & Shopify Web Guideline</title>
+<meta name="description" content="Rustfield Wear brand identity and Shopify web design standards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rw-white:#FFFFFF;--rw-bg-soft:#FAFAFA;--rw-bg-control:#F5F5F5;--rw-border:#E5E5E5;--rw-divider:#CCCCCC;
+  --rw-text-muted:#777777;--rw-text-secondary:#555555;--rw-body:#333333;--rw-text:#111111;
+  --rw-black:#000000;--rw-black-deep:#050505;--rw-black-surface:#171717;--rw-black-hover:#262626;--rw-black-stroke:#383838;--rw-dark-muted:#BDBDBD;
+  --rw-checkout:#9A1619;--rw-checkout-hover:#7D1114;--rw-sale:#D33A43;--rw-sale-light:#FCEBED;
+  --rw-gold-gradient:linear-gradient(110deg,#806020 0%,#A47D2C 22%,#D1A83F 42%,#F1D98B 56%,#C79B39 75%,#8C6824 100%);
+  --rw-gold:#D1A83F;--rw-gold-light:#FBF4E3;
+  --rw-success-bg:#EAF5ED;--rw-success-text:#28643D;--rw-success-border:#C9E2D0;
+  --rw-warning-bg:#FFF5DE;--rw-warning-text:#805F18;--rw-warning-border:#F0DCA9;
+  --rw-info-bg:#EAF2FC;--rw-info-text:#2D5F91;--rw-info-border:#D2E1F4;
+  --rw-error-bg:#FCEBED;--rw-error-text:#A52A34;--rw-error-border:#F0CDD1;
+  --rw-font-body:'Inter',Arial,sans-serif;--rw-font-home:'Barlow Condensed','Arial Narrow',sans-serif;
+  --rw-container:1920px;--rw-gutter:clamp(24px,2.083vw,40px);--rw-radius:4px;--rw-radius-parent:8px;
+  --rw-section-top:44px;--rw-section-bottom:40px;--rw-button-height:48px;--rw-transition:300ms ease;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:26px}body{margin:0;background:#f4f4f4;color:#202020;font:15px/1.55 var(--rw-font-body);-webkit-font-smoothing:antialiased}button,a{font:inherit}a{color:inherit}.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:265px;background:#101010;color:#fff;padding:28px 18px 24px;overflow:auto;z-index:5}.brand{padding:8px 14px 25px;border-bottom:1px solid #303030}.brand-name{font-weight:700;font-size:23px;letter-spacing:1.2px}.brand-sub{font-size:10px;letter-spacing:1.5px;color:#bdbdbd;margin-top:5px}.nav-label{margin:24px 14px 8px;color:#888;font-size:10px;letter-spacing:1.4px;font-weight:700}.nav a{display:block;text-decoration:none;color:#bdbdbd;padding:9px 14px;margin:2px 0;border-radius:4px;font-size:13px;transition:background .2s,color .2s}.nav a:hover,.nav a.active{background:#292929;color:#fff}.nav a.active{box-shadow:inset 2px 0 #D1A83F}.sidebar-foot{margin:28px 14px 0;padding-top:18px;border-top:1px solid #303030;color:#888;font-size:11px}.main{margin-left:265px;min-height:100vh}.topbar{height:54px;background:#fff;border-bottom:1px solid #e7e7e7;display:flex;align-items:center;justify-content:space-between;padding:0 38px;position:sticky;top:0;z-index:4}.topbar span{font-size:11px;color:#777;letter-spacing:.7px}.top-actions{display:flex;gap:8px}.tool-btn{border:1px solid #ddd;background:#fff;color:#222;border-radius:4px;padding:8px 12px;font-size:12px;cursor:pointer}.tool-btn:hover{background:#f3f3f3}.content{max-width:1500px;padding:38px 42px 90px;margin:0 auto}.cover{background:#101010;color:white;border-radius:8px;padding:58px 56px 52px;position:relative;overflow:hidden;margin-bottom:32px;min-height:310px}.cover:after{content:'RW';position:absolute;right:34px;bottom:-72px;color:rgba(255,255,255,.045);font-size:250px;font-weight:700;letter-spacing:-20px;line-height:1}.cover-kicker{font-size:11px;color:#D1A83F;letter-spacing:2px;font-weight:700}.cover h1{font:700 clamp(48px,6vw,78px)/.92 var(--rw-font-home);letter-spacing:.2px;margin:20px 0 12px;max-width:760px}.cover p{color:#bdbdbd;font-size:14px;max-width:610px;margin:0}.cover-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:35px;color:#aaa;font-size:11px;text-transform:uppercase;letter-spacing:1px}.cover-meta strong{color:#fff;font-weight:600}.section{background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:32px 34px;margin:18px 0;scroll-margin-top:76px}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid #eee}.section-num{font-size:11px;letter-spacing:1.2px;font-weight:700;color:#a27c2a}.section h2{font-size:25px;line-height:1.2;margin:5px 0 0;font-weight:700;letter-spacing:-.3px}.section h3{font-size:17px;margin:24px 0 12px;font-weight:700}.section h4{font-size:14px;margin:18px 0 8px;font-weight:700}.section p{margin:8px 0 12px;color:#444}.lead{font-size:16px;line-height:1.65;color:#222!important}.muted{color:#777;font-size:12px}.pill{display:inline-block;border:1px solid #e6e6e6;border-radius:4px;padding:4px 8px;font-size:10px;color:#666;letter-spacing:.5px}.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.info-card{border:1px solid #e8e8e8;border-radius:4px;padding:16px;background:#fff}.info-card strong{display:block;margin-bottom:5px;font-size:13px}.info-card p{margin:0;font-size:13px;color:#666}.kv{width:100%;border-collapse:collapse;font-size:13px}.kv th,.kv td{border-bottom:1px solid #eee;padding:11px 10px;text-align:left;vertical-align:top}.kv th{width:30%;font-weight:600;color:#333}.kv td{color:#555}.swatch-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.swatch{border:1px solid #e7e7e7;border-radius:4px;overflow:hidden;background:#fff;min-width:0}.swatch-color{height:58px;position:relative}.swatch-color.light{border-bottom:1px solid #eee}.swatch-info{padding:9px 10px 10px}.swatch-name{font-size:12px;font-weight:700}.swatch-code{font-size:11px;color:#777;margin-top:2px;font-variant-numeric:tabular-nums}.copy-code{float:right;border:0;background:transparent;color:#888;font-size:10px;cursor:pointer;padding:0 0 0 5px}.copy-code:hover{color:#111}.sample-dark{background:#080808;color:#fff;border-radius:4px;padding:22px}.sample-dark .sample-link{color:#bdbdbd;text-decoration:underline;text-decoration-color:#666;text-underline-offset:4px}.sample-dark .sample-link:hover{color:#fff}.gradient-sample{height:78px;border-radius:4px;background:var(--rw-gold-gradient);border:1px solid rgba(0,0,0,.08)}.semantic{border:1px solid;border-radius:4px;padding:14px}.semantic strong{display:block;font-size:13px}.semantic span{font-size:11px;display:block;margin-top:4px}.font-sample{border:1px solid #e8e8e8;border-radius:4px;padding:17px}.font-sample .eyebrow{font-size:10px;color:#777;text-transform:uppercase;letter-spacing:1px}.font-sample .big{font-size:30px;font-weight:700;line-height:1.08;margin:12px 0 5px}.font-sample .small{font-size:12px;color:#777}.type-table{width:100%;border-collapse:collapse;font-size:12px}.type-table th,.type-table td{padding:10px 9px;border-bottom:1px solid #eee;text-align:left}.type-table th{background:#fafafa;font-weight:700}.demo-btn{height:48px;border-radius:4px;display:flex;align-items:center;justify-content:center;padding:0 22px;font-size:13px;font-weight:700;letter-spacing:.4px;text-decoration:none;transition:background .3s,color .3s,border-color .3s;cursor:pointer}.demo-btn.black{background:#000;color:#fff;border:1px solid #000}.demo-btn.black:hover{background:#262626;border-color:#262626}.demo-btn.white{background:#fff;color:#111;border:1px solid #111}.demo-btn.white:hover{background:#f5f5f5}.demo-btn.red{background:#9A1619;color:#fff;border:1px solid #9A1619}.demo-btn.red:hover{background:#7D1114;border-color:#7D1114}.purchase-demo{border:1px solid #eee;padding:20px;border-radius:4px;display:grid;gap:10px}.purchase-row{display:grid;grid-template-columns:135px 1fr;gap:8px}.qty{height:70px;border:1px solid #e5e5e5;border-radius:8px;display:flex;align-items:center;justify-content:space-around;background:#fff;font-size:18px;color:#111}.qty span{font-size:24px}.purchase-demo .demo-btn{height:70px;font-size:18px}.purchase-demo .red{height:70px}.radius-demo{height:72px;border:1px solid #ddd;background:#f7f7f7;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#555}.parent-radius{border-radius:8px;padding:10px;background:#f1f1f1}.parent-radius .radius-demo{background:#fff}.note{border-left:3px solid #D1A83F;background:#fbf8ef;padding:13px 15px;border-radius:0 4px 4px 0;font-size:13px;color:#5f512f;margin:14px 0}.code-wrap{position:relative;background:#111;color:#eee;border-radius:4px;overflow:hidden;margin-top:12px}.code-wrap pre{margin:0;padding:18px;overflow:auto;font:12px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}.code-copy{position:absolute;top:9px;right:9px;background:#333;color:#fff;border:1px solid #555;border-radius:4px;padding:6px 9px;font-size:11px;cursor:pointer}.checklist{list-style:none;padding:0;margin:8px 0}.checklist li{padding:8px 0;border-bottom:1px solid #eee;font-size:13px;color:#444}.checklist input{margin-right:9px;accent-color:#111}.footnote{font-size:11px;color:#888;margin-top:12px}.footer{padding:22px 0;color:#888;font-size:11px;display:flex;justify-content:space-between;gap:12px}.mobile-note{display:none}
+@media(max-width:1050px){.sidebar{width:220px}.main{margin-left:220px}.content{padding:28px 24px 70px}.swatch-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.sidebar{position:relative;width:100%;height:auto;padding:14px}.brand{padding:4px 8px 12px}.nav-label,.sidebar-foot{display:none}.nav{display:flex;overflow:auto;gap:4px;padding-top:10px}.nav a{white-space:nowrap;padding:8px 10px}.main{margin-left:0}.topbar{padding:0 15px;height:48px}.topbar span{font-size:10px}.content{padding:16px 12px 50px}.cover{padding:35px 24px;min-height:250px}.cover h1{font-size:54px}.cover:after{font-size:150px;right:10px}.section{padding:22px 18px;margin:12px 0}.section h2{font-size:21px}.grid-2,.grid-3{grid-template-columns:1fr}.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}.swatch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.purchase-row{grid-template-columns:100px 1fr}.qty{height:60px}.purchase-demo .demo-btn{height:60px;font-size:15px}.purchase-demo .red{height:60px}.type-table{font-size:11px}.type-table th,.type-table td{padding:8px 5px}.footer{flex-direction:column}.mobile-note{display:block}}
+@media print{body{background:#fff;font-size:11px}.sidebar,.topbar,.tool-btn,.copy-code,.code-copy{display:none!important}.main{margin:0}.content{max-width:none;padding:0}.cover{border-radius:0;break-after:page;min-height:250px}.section{break-inside:avoid;border:1px solid #ddd;box-shadow:none;margin:0 0 12px;padding:20px}.section-head{margin-bottom:14px}.nav{display:none}a{text-decoration:none}.footer{color:#555}@page{size:A4;margin:14mm}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-name">RUSTFIELD WEAR</div><div class="brand-sub">BRAND IDENTITY & SHOPIFY WEB GUIDELINE</div></div>
+  <div class="nav-label">GUIDELINE</div>
+  <nav class="nav" id="sideNav">
+    <a href="#identity" class="active">01 · Brand Identity</a>
+    <a href="#color">02 · Color System</a>
+    <a href="#typography">03 · Typography</a>
+    <a href="#layout">04 · Content Width</a>
+    <a href="#spacing">05 · Spacing</a>
+    <a href="#radius">06 · Border Radius</a>
+    <a href="#cards">07 · Product Cards</a>
+    <a href="#buttons">08 · Buttons</a>
+    <a href="#images">09 · Product Images</a>
+    <a href="#header">10 · Header</a>
+    <a href="#mobile">11 · Mobile</a>
+    <a href="#technical">12 · Shopify Rules</a>
+  </nav>
+  <div class="sidebar-foot">INTERNAL DOCUMENT<br>VERSION 1.2 · DECEMBER 2026</div>
+</aside>
+<main class="main">
+  <div class="topbar"><span>RUSTFIELD WEAR / DESIGN DOCUMENTATION</span><div class="top-actions"><button class="tool-btn" onclick="window.print()">Print / Save PDF</button></div></div>
+  <div class="content">
+    <header class="cover">
+      <div class="cover-kicker">MASTER BRAND GUIDELINE · VERSION 1.2</div>
+      <h1>RUSTFIELD<br>WEAR</h1>
+      <p>Brand Identity & Shopify Web Design System. A practical standard for the team building and maintaining the Rustfield Wear storefront.</p>
+      <div class="cover-meta"><span><strong>MARKET</strong> United States</span><span><strong>CORE CATEGORY</strong> Christian Apparel</span><span><strong>DOCUMENT</strong> Internal Use</span></div>
+    </header>
+
+    <section class="section" id="identity">
+      <div class="section-head"><div><div class="section-num">01 / BRAND FOUNDATION</div><h2>Brand Identity</h2></div><span class="pill">BRAND DIRECTION</span></div>
+      <h3>Rustfield Wear là thương hiệu gì?</h3>
+      <p class="lead"><strong>Rustfield Wear</strong> là thương hiệu Christian Apparel tập trung vào T-shirt, Graphic T-shirt và Hoodie. Thương hiệu kết hợp đức tin Kitô giáo với tinh thần tự do, lòng tự hào và di sản văn hóa Mỹ.</p>
+      <p>Rustfield không hướng đến hình ảnh cửa hàng merchandise tôn giáo truyền thống. Đây là thương hiệu thời trang có thể mặc hàng ngày, trong đó mỗi thiết kế mang thông điệp về niềm tin, giá trị sống và bản sắc của người mặc.</p>
+      <div class="grid-2">
+        <div class="info-card"><strong>Brand positioning</strong><p>Christian Apparel × American Heritage × Everyday Streetwear</p></div>
+        <div class="info-card"><strong>Brand message</strong><p>“More Than Clothing. A Statement of Faith.”</p></div>
+      </div>
+      <h3>Brand values</h3>
+      <div class="grid-3">
+        <div class="info-card"><strong>Faith</strong><p>Đức tin là nền tảng chính của thương hiệu.</p></div>
+        <div class="info-card"><strong>Purpose</strong><p>Trang phục có thông điệp, giá trị và ý nghĩa.</p></div>
+        <div class="info-card"><strong>Community</strong><p>Kết nối những người có cùng niềm tin và tinh thần.</p></div>
+        <div class="info-card"><strong>Freedom</strong><p>Tinh thần tự do và lòng tự hào nước Mỹ.</p></div>
+        <div class="info-card"><strong>Heritage</strong><p>Tôn trọng lịch sử, văn hóa và biểu tượng Mỹ.</p></div>
+      </div>
+      <p class="muted">Faith, Purpose và Community là giá trị cốt lõi. Freedom và Heritage là những yếu tố bổ trợ trong hình ảnh thương hiệu.</p>
+      <h3>Target audience & market</h3>
+      <table class="kv"><tr><th>Thị trường chính</th><td>United States — bán hàng online trên phạm vi toàn nước Mỹ.</td></tr><tr><th>Địa điểm</th><td>United States là thị trường mục tiêu. Địa chỉ trụ sở hoặc cửa hàng vật lý chưa được cung cấp, không tự thêm vào tài liệu.</td></tr><tr><th>Giới tính</th><td>Nam và nữ.</td></tr><tr><th>Độ tuổi</th><td>Nhiều nhóm tuổi; trọng tâm là khách hàng trưởng thành, đặc biệt nhóm trên 30–40 tuổi.</td></tr><tr><th>Sở thích</th><td>Christian lifestyle, American patriotism, vintage streetwear.</td></tr><tr><th>Nhu cầu</th><td>Christian apparel có thiết kế rõ ràng, ý nghĩa và có thể mặc hàng ngày.</td></tr><tr><th>Ngôn ngữ / tiền tệ</th><td>American English / USD.</td></tr></table>
+      <h3>Product scope</h3>
+      <p>Website tập trung vào Christian Apparel: <strong>Christian T-Shirts, Christian Graphic T-Shirts và Christian Hoodies.</strong> Không mở rộng định vị website sang quà tặng hoặc ngành hàng không liên quan.</p>
+      <p>Thiết kế có thể kết hợp quốc kỳ Mỹ, đại bàng, tượng Nữ thần Tự do, thánh giá, câu Kinh Thánh và thông điệp đức tin. Christian là định vị sản phẩm chính; Patriotism là yếu tố nhận diện và cảm hứng bổ trợ.</p>
+      <h3>Brand personality</h3>
+      <p><strong>Bold · Mature · Authentic · Faith-Driven · American Heritage</strong></p>
+    </section>
+
+    <section class="section" id="color">
+      <div class="section-head"><div><div class="section-num">02 / COLOR STANDARDS</div><h2>Color System</h2></div><span class="pill">CLICK HEX TO COPY</span></div>
+      <p class="lead">Website mặc định sử dụng nền trắng. Đen là màu nhận diện và CTA chính; xám phân cấp nội dung; đỏ dành cho sale và checkout; gold chỉ làm điểm nhấn premium.</p>
+      <h3>White & Gray — Main Website System</h3>
+      <div class="swatch-grid">
+        <div class="swatch"><div class="swatch-color light" style="background:#FFFFFF"></div><div class="swatch-info"><div class="swatch-name">Pure White</div><div class="swatch-code">#FFFFFF <button class="copy-code" data-copy="#FFFFFF">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color light" style="background:#FAFAFA"></div><div class="swatch-info"><div class="swatch-name">White Gray</div><div class="swatch-code">#FAFAFA <button class="copy-code" data-copy="#FAFAFA">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color light" style="background:#F5F5F5"></div><div class="swatch-info"><div class="swatch-name">Light Gray</div><div class="swatch-code">#F5F5F5 <button class="copy-code" data-copy="#F5F5F5">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color light" style="background:#E5E5E5"></div><div class="swatch-info"><div class="swatch-name">Border Gray</div><div class="swatch-code">#E5E5E5 <button class="copy-code" data-copy="#E5E5E5">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color light" style="background:#CCCCCC"></div><div class="swatch-info"><div class="swatch-name">Divider Gray</div><div class="swatch-code">#CCCCCC <button class="copy-code" data-copy="#CCCCCC">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#777777"></div><div class="swatch-info"><div class="swatch-name">Muted Text</div><div class="swatch-code">#777777 <button class="copy-code" data-copy="#777777">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#555555"></div><div class="swatch-info"><div class="swatch-name">Secondary Text</div><div class="swatch-code">#555555 <button class="copy-code" data-copy="#555555">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#333333"></div><div class="swatch-info"><div class="swatch-name">Body Text</div><div class="swatch-code">#333333 <button class="copy-code" data-copy="#333333">COPY</button></div></div></div>
+      </div>
+      <p class="muted">Sử dụng: nền chính #FFFFFF; nền section phụ #FAFAFA hoặc #F5F5F5; border #E5E5E5; heading #111111; body #333333; text phụ #777777.</p>
+      <h3>Black System — Brand Black</h3>
+      <div class="swatch-grid">
+        <div class="swatch"><div class="swatch-color" style="background:#000000"></div><div class="swatch-info"><div class="swatch-name">Pure Black</div><div class="swatch-code">#000000 <button class="copy-code" data-copy="#000000">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#050505"></div><div class="swatch-info"><div class="swatch-name">Deep Black</div><div class="swatch-code">#050505 <button class="copy-code" data-copy="#050505">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#080808"></div><div class="swatch-info"><div class="swatch-name">Primary Black</div><div class="swatch-code">#080808 <button class="copy-code" data-copy="#080808">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#171717"></div><div class="swatch-info"><div class="swatch-name">Dark Surface</div><div class="swatch-code">#171717 <button class="copy-code" data-copy="#171717">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#262626"></div><div class="swatch-info"><div class="swatch-name">Black Hover</div><div class="swatch-code">#262626 <button class="copy-code" data-copy="#262626">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#383838"></div><div class="swatch-info"><div class="swatch-name">Dark Stroke</div><div class="swatch-code">#383838 <button class="copy-code" data-copy="#383838">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#BDBDBD"></div><div class="swatch-info"><div class="swatch-name">Dark Secondary Text</div><div class="swatch-code">#BDBDBD <button class="copy-code" data-copy="#BDBDBD">COPY</button></div></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#FFFFFF"></div><div class="swatch-info"><div class="swatch-name">Dark Primary Text</div><div class="swatch-code">#FFFFFF <button class="copy-code" data-copy="#FFFFFF">COPY</button></div></div></div>
+      </div>
+      <div class="sample-dark" style="margin-top:14px"><div style="font-weight:700;color:#fff">LINK ON DARK BACKGROUND</div><p style="margin:8px 0 14px;color:#bdbdbd">Default text / link: #BDBDBD</p><a class="sample-link" href="#color">Hover state preview: #FFFFFF</a></div>
+      <h3>Red System — Sale & Checkout</h3>
+      <div class="grid-2">
+        <div class="info-card"><div style="height:45px;background:#9A1619;border-radius:4px;margin-bottom:10px"></div><strong>Checkout Button · #9A1619</strong><p>Đỏ sẫm cho nút Checkout Now và hành động mua hàng quan trọng.</p></div>
+        <div class="info-card"><div style="height:45px;background:#7D1114;border-radius:4px;margin-bottom:10px"></div><strong>Checkout Hover · #7D1114</strong><p>Trạng thái hover của nút Checkout.</p></div>
+        <div class="info-card"><div style="height:45px;background:#D33A43;border-radius:4px;margin-bottom:10px"></div><strong>Sale · #D33A43</strong><p>Sale badge, sale price và nhãn khuyến mãi.</p></div>
+        <div class="info-card"><div style="height:45px;background:#FCEBED;border:1px solid #f2d4d7;border-radius:4px;margin-bottom:10px"></div><strong>Sale Highlight · #FCEBED</strong><p>Nền pastel cho nội dung sale nhẹ.</p></div>
+      </div>
+      <h3>Gold — Premium Accent</h3>
+      <div class="gradient-sample" title="Antique Gold Gradient"></div>
+      <div class="muted" style="margin-top:7px">Antique Gold Gradient · #806020 → #A47D2C → #D1A83F → #F1D98B → #C79B39 → #8C6824</div>
+      <div class="info-card" style="margin-top:12px"><strong>Gold highlight background</strong><div style="height:40px;background:#FBF4E3;border:1px solid #f0e7d1;border-radius:4px;margin-top:8px"></div><p style="margin-top:7px">#FBF4E3 — dùng cho highlight nhẹ nếu cần.</p></div>
+      <p class="muted">Gold dùng hạn chế cho chữ nhấn, stroke, icon, divider hoặc chi tiết premium. Không dùng làm nền section chính hoặc primary CTA.</p>
+      <h3>Semantic Colors — Pastel UI Notifications</h3>
+      <div class="grid-2">
+        <div class="semantic" style="background:#EAF5ED;border-color:#C9E2D0;color:#28643D"><strong>Success / Voucher</strong><span>Background #EAF5ED · Text #28643D · Border #C9E2D0</span></div>
+        <div class="semantic" style="background:#FFF5DE;border-color:#F0DCA9;color:#805F18"><strong>Warning / Important note</strong><span>Background #FFF5DE · Text #805F18 · Border #F0DCA9</span></div>
+        <div class="semantic" style="background:#EAF2FC;border-color:#D2E1F4;color:#2D5F91"><strong>Information</strong><span>Background #EAF2FC · Text #2D5F91 · Border #D2E1F4</span></div>
+        <div class="semantic" style="background:#FCEBED;border-color:#F0CDD1;color:#A52A34"><strong>Error</strong><span>Background #FCEBED · Text #A52A34 · Border #F0CDD1</span></div>
+      </div>
+      <p class="muted">Màu semantic là quy chuẩn riêng của Rustfield, ánh xạ vào các trường background, text và border trong Color Scheme của Shopify theme. Voucher có thể dùng xanh pastel; sale price vẫn dùng đỏ sale.</p>
+    </section>
+
+    <section class="section" id="typography">
+      <div class="section-head"><div><div class="section-num">03 / TYPE STANDARDS</div><h2>Typography</h2></div><span class="pill">2 FONTS ONLY</span></div>
+      <div class="grid-2">
+        <div class="font-sample"><div class="eyebrow">Homepage H1 ONLY</div><div class="big" style="font-family:var(--rw-font-home);font-size:45px">FAITH OVER FEAR</div><div class="small">Barlow Condensed · Weight 700</div></div>
+        <div class="font-sample"><div class="eyebrow">All other pages & elements</div><div class="big" style="font-family:var(--rw-font-body);font-size:32px">Faith Over Fear</div><div class="small">Inter · Weight 600–700</div></div>
+      </div>
+      <p><strong>Barlow Condensed:</strong> chỉ dùng cho H1 chính trên Homepage. Không tự động áp dụng cho Product Page, Collection Page, About Page hoặc các trang khác.</p>
+      <p><strong>Inter:</strong> sử dụng cho toàn bộ nội dung còn lại trên website, bao gồm H1 của các page bên trong, heading, navigation, body, product title, price và button.</p>
+      <h3>Type Scale</h3>
+      <table class="type-table"><thead><tr><th>Element</th><th>Desktop</th><th>Mobile</th><th>Font / Weight</th></tr></thead><tbody>
+        <tr><td>Homepage H1</td><td>56px / 42pt</td><td>40px / 30pt</td><td>Barlow 700</td></tr>
+        <tr><td>Internal Page H1</td><td>40px / 30pt</td><td>32px / 24pt</td><td>Inter 700</td></tr>
+        <tr><td>H2</td><td>32px / 24pt</td><td>26px / 19.5pt</td><td>Inter 700</td></tr>
+        <tr><td>H3</td><td>24px / 18pt</td><td>22px / 16.5pt</td><td>Inter 600</td></tr>
+        <tr><td>H4</td><td>20px / 15pt</td><td>18px / 13.5pt</td><td>Inter 600</td></tr>
+        <tr><td>H5</td><td>18px / 13.5pt</td><td>17px / 12.75pt</td><td>Inter 600</td></tr>
+        <tr><td>Product title (PDP)</td><td>28px / 21pt</td><td>24px / 18pt</td><td>Inter 600</td></tr>
+        <tr><td>Product card title</td><td>16px / 12pt</td><td>15px / 11.25pt</td><td>Inter 600</td></tr>
+        <tr><td>Body</td><td>16px / 12pt</td><td>15px / 11.25pt</td><td>Inter 400</td></tr>
+        <tr><td>Secondary text</td><td>14px / 10.5pt</td><td>14px / 10.5pt</td><td>Inter 400</td></tr>
+        <tr><td>Small label</td><td>12px / 9pt</td><td>12px / 9pt</td><td>Inter 500–600</td></tr>
+        <tr><td>Navigation</td><td>14px / 10.5pt</td><td>14px / 10.5pt</td><td>Inter 500–600</td></tr>
+        <tr><td>Button</td><td>14px / 10.5pt</td><td>14px / 10.5pt</td><td>Inter 600–700</td></tr>
+      </tbody></table>
+      <p class="muted">Quy đổi: 1 CSS px = 0.75 pt. Khi triển khai website Shopify, sử dụng px hoặc rem; pt chỉ để tham khảo khi đọc thông số.</p>
+      <h3>Typography Spacing</h3>
+      <table class="kv"><tr><th>Homepage H1 line-height</th><td>1.05</td></tr><tr><th>Internal H1 line-height</th><td>1.10</td></tr><tr><th>H2 line-height</th><td>1.20</td></tr><tr><th>H3–H5 line-height</th><td>1.25</td></tr><tr><th>Body line-height</th><td>1.50</td></tr><tr><th>Small text line-height</th><td>1.40</td></tr><tr><th>Button line-height</th><td>1.20</td></tr><tr><th>Heading letter spacing</th><td>-0.3px</td></tr><tr><th>Body letter spacing</th><td>0px</td></tr><tr><th>Button letter spacing</th><td>0.4px</td></tr></table>
+    </section>
+
+    <section class="section" id="layout">
+      <div class="section-head"><div><div class="section-num">04 / PAGE LAYOUT</div><h2>Content Width & Responsive Layout</h2></div><span class="pill">FULL-WIDTH SECTIONS</span></div>
+      <p class="lead">Background của section tràn toàn màn hình. Nội dung bên trong vẫn có khoảng cách hai bên để bố cục dễ đọc, dễ nhìn và không bị dàn trải.</p>
+      <table class="kv"><tr><th>Section width</th><td>100% desktop và mobile.</td></tr><tr><th>Background</th><td>Full width, tràn sát hai mép màn hình.</td></tr><tr><th>Maximum content width</th><td>1920px.</td></tr><tr><th>Desktop horizontal padding</th><td>clamp(24px, 2.083vw, 40px).</td></tr><tr><th>Mobile horizontal padding</th><td>20px mỗi bên.</td></tr><tr><th>Header side padding</th><td>32–40px desktop / 20px mobile.</td></tr></table>
+      <div class="note"><strong>Product Page:</strong> Không ép toàn bộ product page sang full-bleed. Giữ layout gallery và product information hiện tại; chỉ điều chỉnh container khi đã kiểm tra trên các viewport thực tế. Không xóa offset riêng của media support nếu chưa kiểm tra ảnh hưởng đến gallery.</div>
+      <h3>Product page reference audit</h3>
+      <table class="kv"><tr><th>Page width token</th><td>HTML mẫu khai báo <code>--page-width: 2000px</code>.</td></tr><tr><th>Header</th><td>Header tùy chỉnh có chiều cao khoảng 94px và padding ngang 32px.</td></tr><tr><th>Breadcrumb</th><td>Container riêng max-width 1400px, padding ngang 20px desktop và 16px mobile.</td></tr><tr><th>Media support offset</th><td>CSS đẩy `.product__media-support` sang trái 110px ở desktop từ 1024px. Đây là offset của một block cụ thể, không phải padding toàn trang.</td></tr><tr><th>Khuyến nghị</th><td>Không sao chép offset 110px sang Rustfield hoặc dùng nó làm thông số page width. Kiểm tra gallery và information column trên màn hình 1440px, 1600px và 1920px trước khi chỉnh.</td></tr></table>
+      <h3>Breakpoints</h3>
+      <table class="kv"><tr><th>0–479px</th><td>Small mobile</td></tr><tr><th>480–749px</th><td>Mobile</td></tr><tr><th>750–989px</th><td>Tablet</td></tr><tr><th>990–1279px</th><td>Desktop</td></tr><tr><th>1280px trở lên</th><td>Large desktop</td></tr></table>
+      <div class="code-wrap"><button class="code-copy" data-copy-target="layoutCss">COPY CSS</button><pre id="layoutCss">.rw-section {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.rw-section__inner {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding-inline: clamp(24px, 2.083vw, 40px);
+}
+
+@media (max-width: 749px) {
+  .rw-section__inner {
+    padding-inline: 20px;
+  }
+}</pre></div>
+    </section>
+
+    <section class="section" id="spacing">
+      <div class="section-head"><div><div class="section-num">05 / SPACING</div><h2>Section Spacing</h2></div></div>
+      <table class="kv"><tr><th>Section padding top</th><td>44px desktop / 28px mobile.</td></tr><tr><th>Section padding bottom</th><td>40px desktop / 28px mobile.</td></tr><tr><th>Section title → content</th><td>14px desktop / 14px mobile.</td></tr><tr><th>Heading → description</th><td>12px desktop / 10px mobile.</td></tr><tr><th>Description → CTA</th><td>20px desktop / 16px mobile.</td></tr><tr><th>Elements within a group</th><td>16px desktop / 12px mobile.</td></tr></table>
+    </section>
+
+    <section class="section" id="radius">
+      <div class="section-head"><div><div class="section-num">06 / SHAPE STANDARDS</div><h2>Border Radius</h2></div></div>
+      <div class="grid-3"><div><div class="radius-demo">4px radius</div><p class="muted">Button, input, badge, image, card, modal.</p></div><div class="parent-radius"><div class="radius-demo">4px inner</div><p class="muted" style="margin:7px 0 0">8px parent container</p></div><div><div class="radius-demo" style="border-radius:8px">8px parent</div><p class="muted">Shape lớn chứa các shape nhỏ.</p></div></div>
+      <p>Quy chuẩn mặc định: tất cả button, input, badge, product image và card dùng <strong>4px</strong>. Shape lớn bao quanh shape nhỏ dùng <strong>8px</strong>.</p>
+    </section>
+
+    <section class="section" id="cards">
+      <div class="section-head"><div><div class="section-num">07 / PRODUCT GRID</div><h2>Product Cards</h2></div></div>
+      <table class="kv"><tr><th>Product columns</th><td>4 cột desktop / 2 cột mobile.</td></tr><tr><th>Card gap</th><td>16px desktop / 12px mobile.</td></tr><tr><th>Card padding</th><td>12px desktop / 8px mobile.</td></tr><tr><th>Product image ratio</th><td>1:1.</td></tr><tr><th>Border</th><td>1px solid #E5E5E5; có thể bỏ khi layout cần card liền khối.</td></tr><tr><th>Radius</th><td>4px.</td></tr><tr><th>Shadow</th><td>Không dùng shadow đậm.</td></tr></table>
+      <p><strong>Card gap</strong> là khoảng cách trống giữa hai card liền kề, không phải padding bên trong card.</p>
+    </section>
+
+    <section class="section" id="buttons">
+      <div class="section-head"><div><div class="section-num">08 / BUTTON STANDARDS</div><h2>Button System</h2></div><span class="pill">UI PREVIEW</span></div>
+      <div class="grid-3"><div><a class="demo-btn black" href="#buttons">PRIMARY BUTTON</a><p class="muted">Black background · White text.</p></div><div><a class="demo-btn white" href="#buttons">SECONDARY BUTTON</a><p class="muted">White background · Black border.</p></div><div><a class="demo-btn red" href="#buttons">CHECKOUT / SALE</a><p class="muted">Deep red background · White text.</p></div></div>
+      <h3>Product Purchase Area — Reference</h3>
+      <div class="purchase-demo">
+        <div class="purchase-row"><div class="qty"><span>−</span>1<span>+</span></div><div class="demo-btn black">ADD TO CART</div></div>
+        <div class="demo-btn red">CHECKOUT NOW</div>
+      </div>
+      <table class="kv" style="margin-top:15px"><tr><th>Add to Cart</th><td>Background #000000 · Text #FFFFFF.</td></tr><tr><th>Checkout Now</th><td>Background #9A1619 · Text #FFFFFF.</td></tr><tr><th>Checkout hover</th><td>#7D1114.</td></tr><tr><th>Quantity control</th><td>Background #FFFFFF · Text #111111 · Border #E5E5E5.</td></tr><tr><th>Purchase button height</th><td>70px desktop / 60px mobile.</td></tr><tr><th>Quantity width</th><td>135px desktop / 112px mobile.</td></tr><tr><th>Gap quantity → Add to Cart</th><td>8px.</td></tr><tr><th>Gap before Checkout Now</th><td>10px.</td></tr><tr><th>Purchase button font</th><td>18px desktop / 16px mobile; weight 700.</td></tr></table>
+      <h3>General Button Dimensions</h3>
+      <table class="kv"><tr><th>Font</th><td>Inter, 14px, weight 600.</td></tr><tr><th>Height</th><td>48px.</td></tr><tr><th>Horizontal padding</th><td>28px.</td></tr><tr><th>Radius</th><td>4px.</td></tr><tr><th>Transition</th><td>0.3s ease.</td></tr></table>
+      <h3>Hover Color Proposal — Effect Not Yet Locked</h3>
+      <table class="kv"><tr><th>Primary</th><td>#000000 → #262626.</td></tr><tr><th>Secondary</th><td>#FFFFFF → #F5F5F5.</td></tr><tr><th>Checkout / Red</th><td>#9A1619 → #7D1114.</td></tr><tr><th>Link on white</th><td>#555555 → #080808.</td></tr><tr><th>Link on black</th><td>#BDBDBD → #FFFFFF.</td></tr><tr><th>Card border</th><td>#E5E5E5 → #BDBDBD.</td></tr></table>
+      <p class="muted">Đây là đề xuất màu hover. Hiệu ứng hover/animation cuối cùng chưa được khóa.</p>
+    </section>
+
+    <section class="section" id="images">
+      <div class="section-head"><div><div class="section-num">09 / PRODUCT MEDIA</div><h2>Product Images</h2></div></div>
+      <table class="kv"><tr><th>Aspect ratio</th><td><strong>1:1</strong> cho product images và product cards.</td></tr><tr><th>Border radius</th><td>4px.</td></tr><tr><th>Background</th><td>Ưu tiên trắng hoặc giữ nguyên background của ảnh gốc.</td></tr><tr><th>Object fit</th><td>Contain khi cần hiển thị toàn bộ sản phẩm; cover chỉ khi crop không làm mất thiết kế.</td></tr><tr><th>Gallery gap</th><td>10px.</td></tr><tr><th>Color fidelity</th><td>Giữ nguyên màu áo, artwork, typography và chi tiết sản phẩm. Không dùng CSS filter làm đổi màu sản phẩm.</td></tr></table>
+    </section>
+
+    <section class="section" id="header">
+      <div class="section-head"><div><div class="section-num">10 / NAVIGATION</div><h2>Header & Navigation</h2></div></div>
+      <table class="kv"><tr><th>Header height</th><td>94px desktop / 68px mobile.</td></tr><tr><th>Side padding</th><td>32–40px desktop / 20px mobile.</td></tr><tr><th>Navigation font</th><td>Inter, 14px, weight 500–600.</td></tr><tr><th>Icon size</th><td>22px.</td></tr><tr><th>Icon gap</th><td>18px desktop / 14px mobile.</td></tr><tr><th>Default color scheme</th><td>White background, black text and icons.</td></tr></table>
+    </section>
+
+    <section class="section" id="mobile">
+      <div class="section-head"><div><div class="section-num">11 / RESPONSIVE EXPERIENCE</div><h2>Mobile Experience</h2></div></div>
+      <table class="kv"><tr><th>Side padding</th><td>20px.</td></tr><tr><th>Internal H1</th><td>32px.</td></tr><tr><th>H2</th><td>26px.</td></tr><tr><th>Body</th><td>15px.</td></tr><tr><th>Button height</th><td>48px; purchase buttons 60px.</td></tr><tr><th>Product grid</th><td>2 columns.</td></tr><tr><th>Product image</th><td>1:1.</td></tr><tr><th>Card gap</th><td>12px.</td></tr><tr><th>Section spacing</th><td>28px top / 28px bottom.</td></tr><tr><th>Tap target</th><td>Tối thiểu 44 × 44px.</td></tr></table>
+      <p>Không để nội dung tràn ngang. Không yêu cầu hover để xem thông tin hoặc hoàn thành tác vụ. Carousel cần hỗ trợ thao tác vuốt tự nhiên.</p>
+    </section>
+
+    <section class="section" id="technical">
+      <div class="section-head"><div><div class="section-num">12 / DEVELOPMENT</div><h2>Shopify Technical Rules</h2></div><span class="pill">DEVELOPER HANDOFF</span></div>
+      <ul class="checklist"><li><label><input type="checkbox"> CSS mới sử dụng prefix <code>rw-</code>.</label></li><li><label><input type="checkbox"> Sử dụng <code>box-sizing: border-box</code>.</label></li><li><label><input type="checkbox"> Không dùng selector global gây ảnh hưởng theme.</label></li><li><label><input type="checkbox"> Dùng semantic HTML và thứ bậc heading hợp lý.</label></li><li><label><input type="checkbox"> Ảnh có width/height hoặc aspect-ratio để tránh layout shift.</label></li><li><label><input type="checkbox"> Hero image không lazy-load nếu làm chậm hiển thị nội dung đầu tiên.</label></li><li><label><input type="checkbox"> Ảnh dưới màn hình đầu tiên dùng lazy loading.</label></li><li><label><input type="checkbox"> Button có hover, focus, disabled và loading state.</label></li><li><label><input type="checkbox"> Icon-only button có aria-label.</label></li><li><label><input type="checkbox"> Hỗ trợ keyboard navigation và focus visible.</label></li><li><label><input type="checkbox"> Tôn trọng prefers-reduced-motion.</label></li><li><label><input type="checkbox"> Kiểm tra responsive và overflow trên mobile.</label></li><li><label><input type="checkbox"> Không dùng CSS filter làm thay đổi màu sản phẩm.</label></li></ul>
+      <h3>Global CSS Tokens</h3>
+      <p class="muted">Bản đầy đủ có trong file riêng <strong>RUSTFIELD_DESIGN_TOKENS.css</strong>. Có thể copy trực tiếp từ khung bên dưới.</p>
+      <div class="code-wrap"><button class="code-copy" data-copy-target="tokensPreview">COPY CSS</button><pre id="tokensPreview">:root {
+  --rw-bg: #FFFFFF;
+  --rw-bg-secondary: #FAFAFA;
+  --rw-bg-control: #F5F5F5;
+  --rw-border: #E5E5E5;
+  --rw-text-primary: #111111;
+  --rw-text-secondary: #555555;
+  --rw-text-muted: #777777;
+  --rw-black: #000000;
+  --rw-black-deep: #050505;
+  --rw-black-hover: #262626;
+  --rw-checkout: #9A1619;
+  --rw-checkout-hover: #7D1114;
+  --rw-sale: #D33A43;
+  --rw-sale-light: #FCEBED;
+  --rw-gold-gradient: linear-gradient(
+    110deg, #806020 0%, #A47D2C 22%,
+    #D1A83F 42%, #F1D98B 56%,
+    #C79B39 75%, #8C6824 100%
+  );
+  --rw-font-body: "Inter", sans-serif;
+  --rw-font-home-h1: "Barlow Condensed", sans-serif;
+  --rw-container: 1920px;
+  --rw-radius: 4px;
+  --rw-radius-parent: 8px;
+}</pre></div>
+      <p class="footnote">Ghi chú: font Google được tải từ Google Fonts khi có kết nối internet. Nếu mở offline, tài liệu vẫn hoạt động với font fallback.</p>
+    </section>
+    <div class="footer"><span>RUSTFIELD WEAR · INTERNAL BRAND & WEB STANDARD</span><span>VERSION 1.2 · DECEMBER 2026</span></div>
+  </div>
+</main>
+</div>
+<script>
+function copyText(text,el){
+  const done=()=>{if(el){const old=el.textContent;el.textContent='COPIED';setTimeout(()=>el.textContent=old,1200)}};
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done).catch(()=>fallback(text,done));}
+  else fallback(text,done);
+}
+function fallback(text,done){const t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(e){}t.remove()}
+document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',()=>copyText(btn.dataset.copy,btn)));
+document.querySelectorAll('[data-copy-target]').forEach(btn=>btn.addEventListener('click',()=>{const el=document.getElementById(btn.dataset.copyTarget);if(el)copyText(el.innerText,btn)}));
+const navLinks=[...document.querySelectorAll('#sideNav a')];const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));}})},{rootMargin:'-18% 0px -70% 0px'});sections.forEach(s=>observer.observe(s));
+</script>
+</body>
+</html>
