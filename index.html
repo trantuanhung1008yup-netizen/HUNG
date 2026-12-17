@@ -3,18 +3,18 @@
 <title>Hưng · Link HTML</title>
 <style>body{background:#f2f5f3;color:#183c33;font:17px/1.6 system-ui;margin:10vh auto;padding:24px;max-width:640px}main{padding:6%;background:white;border-radius:20px}input,button{font:inherit;padding:12px;border-radius:9px;border:1px solid #abc}input{width:100%;box-sizing:border-box}button{background:#155747;color:white;cursor:pointer}a{color:#116750;overflow-wrap:anywhere}small{letter-spacing:3px}</style>
 <main><small>HUNG / HTML</small><h1>Tạo link chia sẻ</h1>
-<p><a href="https://github.com/trantuanhung1008yup-netizen/HUNG/upload/main/docs">Tải file lên thư mục docs ↗</a> rồi chọn Commit changes. Chỉ tải nội dung có thể công khai.</p>
-<label for="path">Đường dẫn file bên trong docs</label>
-<input id="path" placeholder="Ví dụ  rustfield/demo.html">
+<p><a href="https://github.com/trantuanhung1008yup-netizen/HUNG/upload/main/website">Tải file lên thư mục website ↗</a> rồi chọn Commit changes. Chỉ tải nội dung có thể công khai.</p>
+<label for="path">Đường dẫn file bên trong website</label>
+<input id="path" placeholder="Ví dụ  Rustfield/demo.html">
 <p><a id="link"></a></p><button hidden id="copy">Sao chép link</button>
 <p>Link chỉ hoạt động sau khi GitHub Pages xuất bản file.</p></main>
 <script>
 const field=document.querySelector('input'),out=document.querySelector('#link'),btn=document.querySelector('button');
 field.oninput=()=>{
-const parts=field.value.trim().replace(/^\/?(docs\/)?/,'').split('/');
+const parts=field.value.trim().replace(/^\/?(website\/)?/,'').split('/');
 const ok=parts.every(p=>p&&p!=='.'&&p!=='..')&&/\.html?$/i.test(parts.at(-1));
 btn.hidden=!ok;btn.textContent='Sao chép link';out.removeAttribute('href');out.textContent='';
-if(ok)out.textContent=out.href=new URL(parts.map(encodeURIComponent).join('/'),location.href).href;
+if(ok)out.textContent=out.href=new URL("website/"+parts.map(encodeURIComponent).join('/'),location.href).href;
 };
 btn.onclick=async()=>{try{await navigator.clipboard.writeText(out.href);btn.textContent='Đã sao chép'}catch{btn.textContent='Hãy sao chép link phía trên'}};
 </script></html>
